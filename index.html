@@ -1,0 +1,1890 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EKIPA OLSENA · Opróżnianie mieszkań, piwnic, strychów i garaży · Gdynia i Trójmiasto</title>
+  <meta name="description" content="EKIPA OLSENA — opróżnianie mieszkań, piwnic, strychów i garaży w Gdyni i całym Trójmieście. Ocena 4,9 w Google (47 opinii). Szybka wycena ze zdjęć na WhatsApp: 518 830 288.">
+  <meta name="theme-color" content="#121417">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23F5C518' stroke='%23121417' stroke-width='3'/%3E%3Ctext x='32' y='40' text-anchor='middle' fill='%23121417' font-family='Arial,sans-serif' font-size='24' font-weight='700'%3EEO%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #F7F6F2;
+      --surface: #FFFFFF;
+      --surface-soft: #EFECE5;
+      --dark: #121417;
+      --dark-elevated: #1A1D22;
+      --dark-border: rgba(255, 255, 255, 0.11);
+      --border: rgba(18, 20, 23, 0.10);
+      --border-strong: rgba(18, 20, 23, 0.20);
+      --text: #121417;
+      --text-secondary: #525866;
+      --text-muted: #6B7280;
+      --text-on-dark: #F8F8F6;
+      --text-on-dark-muted: #A1A8B3;
+      --brand: #F5C518;
+      --brand-hover: #E0B000;
+      --brand-soft: rgba(245, 197, 24, 0.18);
+      --brand-border: rgba(245, 197, 24, 0.55);
+      --wa: #16A34A;
+      --wa-hover: #15803D;
+      --wa-soft: rgba(22, 163, 74, 0.10);
+      --wa-border: rgba(22, 163, 74, 0.30);
+      --wa-bright: #22C55E;
+      --shadow-card: 0 2px 10px rgba(18, 20, 23, 0.04);
+      --shadow-hover: 0 8px 22px rgba(18, 20, 23, 0.08);
+      --radius-sm: 10px;
+      --radius-md: 14px;
+      --radius-lg: 18px;
+      --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+      --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+      --container: 1120px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: auto;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: var(--font-body);
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      overflow-x: hidden;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      overflow-x: hidden;
+      min-height: 100vh;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input {
+      font-family: inherit;
+      color: inherit;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--brand);
+      outline-offset: 2px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin-inline: auto;
+      padding-inline: 20px;
+    }
+
+    /* Sticky Dark Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      background: rgba(18, 20, 23, 0.96);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--dark-border);
+      color: var(--text-on-dark);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      height: 64px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .brand-emblem {
+      width: 38px;
+      height: 38px;
+      flex-shrink: 0;
+      display: block;
+    }
+
+    .brand-wordmark {
+      font-family: var(--font-display);
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      color: var(--text-on-dark);
+      white-space: nowrap;
+      line-height: 1.1;
+    }
+
+    .brand-wordmark span {
+      display: block;
+      font-family: var(--font-body);
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--text-on-dark-muted);
+      letter-spacing: 0.01em;
+    }
+
+    .header-nav {
+      display: none;
+      align-items: center;
+      gap: 22px;
+    }
+
+    .header-nav a {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--text-on-dark-muted);
+      transition: color 160ms ease;
+    }
+
+    .header-nav a:hover {
+      color: var(--brand);
+    }
+
+    .header-call {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: var(--brand);
+      color: var(--dark);
+      font-family: var(--font-mono);
+      font-size: 13px;
+      font-weight: 700;
+      padding: 9px 13px;
+      border-radius: var(--radius-sm);
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: background-color 160ms ease, transform 150ms ease;
+    }
+
+    .header-call:hover {
+      background: var(--brand-hover);
+    }
+
+    .header-call:active {
+      transform: translateY(1px);
+    }
+
+    /* Dark Brand Hero */
+    .hero {
+      background:
+        radial-gradient(640px 320px at 84% 18%, rgba(245, 197, 24, 0.14), transparent 68%),
+        var(--dark);
+      color: var(--text-on-dark);
+      padding: 24px 0 32px;
+      border-bottom: 3px solid var(--brand);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .trust-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--dark-elevated);
+      border: 1px solid var(--dark-border);
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-on-dark);
+      margin-bottom: 14px;
+      width: fit-content;
+      max-width: 100%;
+    }
+
+    .trust-star {
+      color: var(--brand);
+      display: inline-flex;
+      flex-shrink: 0;
+    }
+
+    .trust-meta {
+      color: var(--text-on-dark-muted);
+      font-weight: 500;
+    }
+
+    .hero h1 {
+      font-family: var(--font-display);
+      font-size: clamp(29px, 7.6vw, 48px);
+      line-height: 1.08;
+      letter-spacing: -0.028em;
+      font-weight: 700;
+      color: var(--text-on-dark);
+      max-width: 17ch;
+      text-wrap: balance;
+      margin-bottom: 13px;
+    }
+
+    .hero-lead {
+      font-size: 15.5px;
+      line-height: 1.55;
+      color: var(--text-on-dark-muted);
+      max-width: 54ch;
+      margin-bottom: 20px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      min-height: 50px;
+      padding: 13px 20px;
+      border-radius: var(--radius-sm);
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: background-color 160ms ease, border-color 160ms ease, transform 150ms ease, color 160ms ease;
+      text-align: center;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-brand {
+      background: var(--brand);
+      color: var(--dark);
+    }
+
+    .btn-brand:hover {
+      background: var(--brand-hover);
+    }
+
+    .btn-dark-outline {
+      background: var(--dark-elevated);
+      border-color: rgba(255, 255, 255, 0.24);
+      color: var(--text-on-dark);
+    }
+
+    .btn-dark-outline:hover {
+      background: #232830;
+      border-color: rgba(255, 255, 255, 0.40);
+    }
+
+    .btn-outline {
+      background: var(--surface);
+      border-color: var(--border-strong);
+      color: var(--text);
+    }
+
+    .btn-outline:hover {
+      background: var(--surface-soft);
+    }
+
+    .btn-wa {
+      background: var(--wa);
+      color: #FFFFFF;
+    }
+
+    .btn-wa:hover {
+      background: var(--wa-hover);
+    }
+
+    .mono-num {
+      font-family: var(--font-mono);
+      letter-spacing: -0.01em;
+    }
+
+    /* Brand Seal Card in Hero */
+    .seal-card {
+      background: var(--dark-elevated);
+      border: 1px solid var(--dark-border);
+      border-radius: var(--radius-lg);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .seal-top {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .seal-svg {
+      width: 108px;
+      height: 108px;
+      flex-shrink: 0;
+      display: block;
+    }
+
+    .seal-stats {
+      min-width: 0;
+      flex: 1;
+    }
+
+    .seal-score-row {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+
+    .seal-score {
+      font-family: var(--font-display);
+      font-size: 32px;
+      font-weight: 700;
+      line-height: 1;
+      color: var(--text-on-dark);
+      letter-spacing: -0.02em;
+    }
+
+    .seal-stars {
+      display: flex;
+      gap: 2px;
+      color: var(--brand);
+    }
+
+    .seal-reviews {
+      font-size: 13px;
+      color: var(--text-on-dark-muted);
+      margin-bottom: 8px;
+    }
+
+    .seal-meta-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .seal-chip {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 4px 8px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      color: var(--text-on-dark);
+      white-space: nowrap;
+    }
+
+    .seal-chip.is-live {
+      background: rgba(34, 197, 94, 0.14);
+      border-color: rgba(34, 197, 94, 0.34);
+      color: #86EFAC;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .live-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--wa-bright);
+    }
+
+    .seal-quote {
+      display: none;
+      padding-top: 14px;
+      border-top: 1px solid var(--dark-border);
+      font-size: 13px;
+      line-height: 1.5;
+      color: var(--text-on-dark-muted);
+    }
+
+    .seal-quote strong {
+      color: var(--text-on-dark);
+    }
+
+    /* Facts Strip */
+    .facts-strip {
+      padding: 24px 0;
+      background: var(--surface-soft);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .facts-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    .fact-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 15px 16px;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+    }
+
+    .fact-val {
+      font-family: var(--font-display);
+      font-size: 19px;
+      font-weight: 700;
+      color: var(--text);
+      letter-spacing: -0.02em;
+      margin-bottom: 3px;
+      line-height: 1.2;
+    }
+
+    .fact-label {
+      font-size: 13px;
+      color: var(--text-secondary);
+      line-height: 1.38;
+    }
+
+    /* Sections */
+    .section {
+      padding: 50px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-header {
+      max-width: 920px;
+      margin-bottom: 26px;
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(23px, 5.2vw, 33px);
+      font-weight: 700;
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+      color: var(--text);
+      margin-bottom: 10px;
+      text-wrap: balance;
+    }
+
+    .section-desc {
+      font-size: 15px;
+      color: var(--text-secondary);
+      line-height: 1.55;
+      max-width: 66ch;
+    }
+
+    /* Services 2x2 */
+    .services-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    .service-card {
+      appearance: none;
+      text-align: left;
+      width: 100%;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      cursor: pointer;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+      transition: border-color 180ms ease, box-shadow 180ms ease, transform 160ms ease;
+    }
+
+    .service-card:hover {
+      border-color: var(--dark);
+      box-shadow: var(--shadow-hover);
+      transform: translateY(-2px);
+    }
+
+    .service-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .service-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      background: var(--dark);
+      color: var(--brand);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .service-tag {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--dark);
+      background: var(--brand-soft);
+      border: 1px solid var(--brand-border);
+      padding: 4px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .service-card h3 {
+      font-family: var(--font-display);
+      font-size: 19px;
+      font-weight: 700;
+      line-height: 1.25;
+      color: var(--text);
+    }
+
+    .service-card p {
+      font-size: 14px;
+      color: var(--text-secondary);
+      line-height: 1.55;
+    }
+
+    /* Interactive WhatsApp Calculator */
+    .builder-shell {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      align-items: start;
+    }
+
+    .builder-panel,
+    .preview-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .builder-panel.is-highlighted {
+      border-color: var(--dark);
+      box-shadow: 0 0 0 3px var(--brand);
+    }
+
+    .step-group {
+      padding-bottom: 18px;
+      margin-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .step-label {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 11px;
+    }
+
+    .step-num {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--dark);
+      background: var(--brand);
+      width: 24px;
+      height: 24px;
+      border-radius: 6px;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .chip-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .choice-chip {
+      appearance: none;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      border-radius: var(--radius-sm);
+      padding: 10px 13px;
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+    }
+
+    .choice-chip:hover {
+      border-color: var(--border-strong);
+      color: var(--text);
+    }
+
+    .choice-chip[aria-pressed="true"] {
+      background: var(--dark);
+      border-color: var(--dark);
+      color: var(--brand);
+    }
+
+    .photo-check-wrap {
+      margin-top: 18px;
+    }
+
+    .check-pill {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      background: var(--wa-soft);
+      border: 1px solid var(--wa-border);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: #14532D;
+      cursor: pointer;
+      user-select: none;
+      line-height: 1.4;
+    }
+
+    .check-pill input {
+      accent-color: var(--wa);
+      width: 17px;
+      height: 17px;
+      margin-top: 1px;
+      flex-shrink: 0;
+      cursor: pointer;
+    }
+
+    .note-field-wrap {
+      margin-top: 16px;
+    }
+
+    .note-label {
+      display: block;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-secondary);
+      margin-bottom: 8px;
+    }
+
+    .note-input {
+      width: 100%;
+      background: var(--bg);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      font-size: 14px;
+      color: var(--text);
+    }
+
+    .note-input::placeholder {
+      color: var(--text-muted);
+    }
+
+    .note-input:focus {
+      outline: none;
+      border-color: var(--dark);
+      box-shadow: 0 0 0 2px var(--brand-soft);
+    }
+
+    .preview-panel {
+      border-top: 3px solid var(--brand);
+    }
+
+    .preview-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .preview-title {
+      font-family: var(--font-display);
+      font-size: 15.5px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .preview-badge {
+      font-size: 12px;
+      font-weight: 700;
+      color: #166534;
+      background: var(--wa-soft);
+      border: 1px solid var(--wa-border);
+      padding: 4px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .preview-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 15px;
+      font-size: 13.8px;
+      line-height: 1.6;
+      color: var(--text);
+      white-space: pre-line;
+      margin-bottom: 12px;
+      min-height: 152px;
+    }
+
+    .photo-tip {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: var(--brand-soft);
+      border: 1px solid var(--brand-border);
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+      font-size: 12.8px;
+      line-height: 1.45;
+      color: var(--dark);
+      margin-bottom: 14px;
+    }
+
+    .photo-tip svg {
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .preview-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .preview-secondary-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .btn-small {
+      min-height: 44px;
+      padding: 10px 12px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .btn-copied {
+      background: var(--wa-soft);
+      border-color: var(--wa-border);
+      color: #166534;
+    }
+
+    /* 3-Step Process */
+    .process-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    .process-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .process-num {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--dark);
+      background: var(--brand);
+      padding: 4px 9px;
+      border-radius: 6px;
+      margin-bottom: 12px;
+    }
+
+    .process-card h3 {
+      font-family: var(--font-display);
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 6px;
+      line-height: 1.25;
+    }
+
+    .process-card p {
+      font-size: 14px;
+      color: var(--text-secondary);
+      line-height: 1.55;
+    }
+
+    /* Reviews */
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    .review-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .review-stars {
+      display: flex;
+      gap: 2px;
+      color: #D9A000;
+      margin-bottom: 10px;
+    }
+
+    .review-text {
+      font-size: 14.5px;
+      line-height: 1.6;
+      color: var(--text);
+    }
+
+    .review-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+    }
+
+    .review-author {
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .review-date {
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+
+    /* FAQ */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      max-width: 820px;
+    }
+
+    .faq-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-card);
+      transition: border-color 180ms ease;
+    }
+
+    .faq-item.is-open {
+      border-color: var(--dark);
+    }
+
+    .faq-trigger {
+      appearance: none;
+      width: 100%;
+      background: none;
+      border: none;
+      padding: 18px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      text-align: left;
+      cursor: pointer;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .faq-trigger:focus,
+    .faq-trigger:focus-visible {
+      outline: none;
+    }
+
+    .faq-item:has(.faq-trigger:focus-visible) {
+      outline: 2px solid var(--brand);
+      outline-offset: 2px;
+    }
+
+    .faq-chevron {
+      width: 20px;
+      height: 20px;
+      color: var(--dark);
+      flex-shrink: 0;
+      transition: transform 240ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .faq-item.is-open .faq-chevron {
+      transform: rotate(180deg);
+    }
+
+    .faq-panel {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 260ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .faq-item.is-open .faq-panel {
+      grid-template-rows: 1fr;
+    }
+
+    .faq-panel-inner {
+      overflow: hidden;
+    }
+
+    .faq-answer {
+      padding: 0 20px 18px;
+      font-size: 14px;
+      line-height: 1.6;
+      color: var(--text-secondary);
+    }
+
+    /* Dark Footer */
+    .site-footer {
+      background: var(--dark);
+      color: var(--text-on-dark);
+      padding: 34px 0 38px;
+      border-top: 3px solid var(--brand);
+    }
+
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-display);
+      font-size: 17px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .footer-meta {
+      font-size: 13.5px;
+      color: var(--text-on-dark-muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 18px;
+      margin-bottom: 16px;
+    }
+
+    .footer-meta a {
+      font-family: var(--font-mono);
+      color: var(--brand);
+      font-weight: 600;
+    }
+
+    .footer-note {
+      font-size: 12px;
+      color: var(--text-on-dark-muted);
+      padding-top: 14px;
+      border-top: 1px solid var(--dark-border);
+    }
+
+    /* Mobile Sticky Bottom Bar (< 768px only) */
+    .mobile-sticky-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 70;
+      background: rgba(18, 20, 23, 0.97);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-top: 1px solid var(--dark-border);
+      padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px));
+      display: grid;
+      grid-template-columns: 0.9fr 1.25fr;
+      gap: 10px;
+    }
+
+    .mobile-sticky-bar .btn {
+      min-height: 46px;
+      padding: 10px 12px;
+      font-size: 13.5px;
+    }
+
+    @media (max-width: 767px) {
+      .site-footer {
+        padding-bottom: 96px;
+      }
+
+      .hero .btn-brand {
+        font-size: 13.8px;
+        padding: 13px 14px;
+        white-space: nowrap;
+      }
+
+      .hero {
+        padding: 18px 0 26px;
+      }
+
+      .trust-pill {
+        margin-bottom: 12px;
+        font-size: 12px;
+      }
+
+      .hero h1 {
+        font-size: 29px;
+        margin-bottom: 10px;
+      }
+
+      .hero-lead {
+        font-size: 14.5px;
+        margin-bottom: 16px;
+      }
+
+      .seal-card {
+        padding: 14px;
+      }
+
+      .seal-svg {
+        width: 84px;
+        height: 84px;
+      }
+
+      .seal-score {
+        font-size: 28px;
+      }
+
+      .brand-wordmark span {
+        display: none;
+      }
+    }
+
+    @media (min-width: 768px) {
+      .mobile-sticky-bar {
+        display: none;
+      }
+
+      .header-nav {
+        display: flex;
+      }
+
+      .hero {
+        padding: 52px 0 58px;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1.22fr 0.82fr;
+        gap: 36px;
+      }
+
+      .hero-actions {
+        flex-direction: row;
+        flex-wrap: wrap;
+      }
+
+      .seal-card {
+        padding: 22px;
+      }
+
+      .seal-quote {
+        display: block;
+      }
+
+      .facts-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 16px;
+      }
+
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+      }
+
+      .builder-shell {
+        grid-template-columns: 1.14fr 0.86fr;
+        gap: 24px;
+      }
+
+      .preview-panel {
+        position: sticky;
+        top: 84px;
+      }
+
+      .process-grid,
+      .reviews-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="EKIPA OLSENA — strona główna">
+        <svg class="brand-emblem" viewBox="0 0 64 64" aria-hidden="true">
+          <circle cx="32" cy="32" r="30" fill="#F5C518" stroke="#121417" stroke-width="2.5"></circle>
+          <circle cx="32" cy="32" r="24" fill="none" stroke="#121417" stroke-width="1.5" stroke-dasharray="3 2"></circle>
+          <text x="32" y="38" text-anchor="middle" fill="#121417" font-family="Space Grotesk, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.5">EO</text>
+        </svg>
+        <span class="brand-wordmark">
+          EKIPA OLSENA
+          <span>Gdynia · Trójmiasto</span>
+        </span>
+      </a>
+
+      <nav class="header-nav" aria-label="Nawigacja">
+        <a href="#uslugi" data-scroll-target="uslugi">Usługi</a>
+        <a href="#wycena" data-scroll-target="wycena">Wycena WhatsApp</a>
+        <a href="#jak-dzialamy" data-scroll-target="jak-dzialamy">Jak działamy</a>
+        <a href="#opinie" data-scroll-target="opinie">Opinie (47)</a>
+        <a href="#faq" data-scroll-target="faq">FAQ</a>
+      </nav>
+
+      <a href="tel:+48518830288" class="header-call" aria-label="Zadzwoń pod numer 518 830 288">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+        </svg>
+        <span>518 830 288</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="trust-pill">
+            <span class="trust-star" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </span>
+            <span>4,9 w Google (47 opinii)</span>
+            <span class="trust-meta">· Gdynia i całe Trójmiasto</span>
+          </div>
+
+          <h1>Opróżnianie mieszkań, piwnic i garaży w Trójmieście bez stresu</h1>
+          <p class="hero-lead">
+            Wynosimy stare meble, czyścimy mieszkania, piwnice, strychy i garaże oraz zostawiamy porządek nawet w 1–2 dni. Szybkie terminy i rozsądna cena.
+          </p>
+
+          <div class="hero-actions">
+            <button type="button" class="btn btn-brand" data-scroll-target="wycena">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+              </svg>
+              <span>Szybka wycena na WhatsApp (ze zdjęć)</span>
+            </button>
+            <a href="tel:+48518830288" class="btn btn-dark-outline">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+              <span>Zadzwoń: <span class="mono-num">518 830 288</span></span>
+            </a>
+          </div>
+        </div>
+
+        <aside class="seal-card" aria-label="Znak firmowy i ocena EKIPA OLSENA">
+          <div class="seal-top">
+            <svg class="seal-svg" viewBox="0 0 140 140" role="img" aria-label="Logo EKIPA OLSENA: opróżnianie mieszkań, piwnic, strychów i garaży">
+              <circle cx="70" cy="70" r="66" fill="#F5C518" stroke="#121417" stroke-width="4"></circle>
+              <circle cx="70" cy="70" r="59" fill="none" stroke="#121417" stroke-width="1.5"></circle>
+              <text x="70" y="51" text-anchor="middle" fill="#121417" font-family="Space Grotesk, sans-serif" font-size="21" font-weight="700" letter-spacing="0.3">EKIPA</text>
+              <text x="70" y="72" text-anchor="middle" fill="#121417" font-family="Space Grotesk, sans-serif" font-size="20" font-weight="700" letter-spacing="0.2">OLSENA</text>
+              <line x1="30" y1="81" x2="110" y2="81" stroke="#121417" stroke-width="1.6"></line>
+              <text x="70" y="92" text-anchor="middle" fill="#121417" font-family="Plus Jakarta Sans, sans-serif" font-size="6.1" font-weight="700" letter-spacing="0.2">OPRÓŻNIANIE MIESZKAŃ</text>
+              <text x="70" y="101.5" text-anchor="middle" fill="#121417" font-family="Plus Jakarta Sans, sans-serif" font-size="5.6" font-weight="700" letter-spacing="0.2">PIWNIC · STRYCHÓW</text>
+              <text x="70" y="110.5" text-anchor="middle" fill="#121417" font-family="Plus Jakarta Sans, sans-serif" font-size="5.6" font-weight="700" letter-spacing="0.2">I GARAŻY</text>
+            </svg>
+
+            <div class="seal-stats">
+              <div class="seal-score-row">
+                <span class="seal-score">4,9</span>
+                <div class="seal-stars" aria-label="Ocena 4,9 na 5 gwiazdek">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                </div>
+              </div>
+              <div class="seal-reviews">47 opinii w Google Maps</div>
+              <div class="seal-meta-chips">
+                <span class="seal-chip is-live"><span class="live-dot" aria-hidden="true"></span>Od 08:00</span>
+                <span class="seal-chip">Trójmiasto</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="seal-quote">
+            „Super ekipa. Mieszkanie i piwnica opróżnione. Cena bardzo atrakcyjna. Dla mnie bardzo duży kłopot z głowy.” — <strong>Lech&nbsp;Rychlinski</strong>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="facts-strip" aria-label="Najważniejsze atuty">
+      <div class="container facts-grid">
+        <div class="fact-box">
+          <div class="fact-val">4,9 ★</div>
+          <div class="fact-label">47 opinii klientów w&nbsp;Google</div>
+        </div>
+        <div class="fact-box">
+          <div class="fact-val">Trójmiasto</div>
+          <div class="fact-label">Gdynia, Sopot, Gdańsk i&nbsp;okolice</div>
+        </div>
+        <div class="fact-box">
+          <div class="fact-val">Wynos i porządek</div>
+          <div class="fact-label">Wynos, wywóz i&nbsp;sprzątanie po&nbsp;pracy</div>
+        </div>
+        <div class="fact-box">
+          <div class="fact-val">Wycena ze zdjęć</div>
+          <div class="fact-label">Bezpłatna wycena na&nbsp;WhatsApp</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="uslugi">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Czym się zajmujemy</h2>
+          <p class="section-desc">
+            Kliknij usługę — od razu zaznaczymy ją w kalkulatorze poniżej i przejdziemy do szybkiej wyceny na WhatsApp.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <button type="button" class="service-card" data-select-place="Mieszkanie">
+            <div class="service-head">
+              <span class="service-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 10.5L12 3l9 7.5"></path>
+                  <path d="M5 9.5V20h14V9.5"></path>
+                  <path d="M9.5 20v-5.5h5V20"></path>
+                </svg>
+              </span>
+              <span class="service-tag">Wyceń w 30 sek.</span>
+            </div>
+            <h3>Opróżnianie mieszkań i domów</h3>
+            <p>
+              Kompleksowe opróżnianie mieszkań do zera po spadku, przed sprzedażą albo przed remontem. Sprawna realizacja nawet w 1–2 dni.
+            </p>
+          </button>
+
+          <button type="button" class="service-card" data-select-place="Piwnica">
+            <div class="service-head">
+              <span class="service-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 8l-9-5-9 5v8l9 5 9-5V8z"></path>
+                  <path d="M3 8l9 5 9-5"></path>
+                  <path d="M12 13v8"></path>
+                </svg>
+              </span>
+              <span class="service-tag">Wyceń w 30 sek.</span>
+            </div>
+            <h3>Piwnice, strychy i garaże</h3>
+            <p>
+              Opróżnianie komórek lokatorskich, zagraconych piwnic, strychów i garaży. Wynosimy wszystko sprawnie i czyścimy miejsce do gołych ścian.
+            </p>
+          </button>
+
+          <button type="button" class="service-card" data-select-place="Pojedyncze meble / AGD">
+            <div class="service-head">
+              <span class="service-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="7" width="14" height="10" rx="1"></rect>
+                  <path d="M16 10h3.5l2.5 3v4h-6v-7z"></path>
+                  <circle cx="6.5" cy="18.5" r="1.5"></circle>
+                  <circle cx="18.5" cy="18.5" r="1.5"></circle>
+                </svg>
+              </span>
+              <span class="service-tag">Wyceń w 30 sek.</span>
+            </div>
+            <h3>Wywóz starych mebli, AGD i gabarytów</h3>
+            <p>
+              Wynoszenie i wywóz ciężkich szaf, wersalek, pralek, lodówek oraz innych dużych gabarytów. Nie musisz niczego dźwigać samodzielnie.
+            </p>
+          </button>
+
+          <button type="button" class="service-card" data-select-place="Mieszkanie">
+            <div class="service-head">
+              <span class="service-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 11l3 3L22 4"></path>
+                  <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+                </svg>
+              </span>
+              <span class="service-tag">Wyceń w 30 sek.</span>
+            </div>
+            <h3>Sprzątanie i porządkowanie lokali</h3>
+            <p>
+              Po wyniesieniu rzeczy dokładnie sprzątamy opróżniony lokal oraz klatkę schodową, żeby przestrzeń od razu nadawała się do przekazania dalej.
+            </p>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="wycena">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Szybka wycena na WhatsApp w&nbsp;30&nbsp;sek. (też ze zdjęć)</h2>
+          <p class="section-desc">
+            Zaznacz 4 krótkie opcje — gotowa wiadomość ułoży się sama i otworzy w WhatsApp lub SMS pod numerem 518 830 288.
+          </p>
+        </div>
+
+        <div class="builder-shell">
+          <div class="builder-panel" id="builderPanel">
+            <div class="step-group">
+              <div class="step-label">
+                <span class="step-num">1</span>
+                <span>Co opróżniamy?</span>
+              </div>
+              <div class="chip-grid" data-group="place" role="group" aria-label="Co opróżniamy">
+                <button type="button" class="choice-chip" data-value="Mieszkanie" aria-pressed="true">Mieszkanie</button>
+                <button type="button" class="choice-chip" data-value="Piwnica" aria-pressed="false">Piwnica</button>
+                <button type="button" class="choice-chip" data-value="Strych" aria-pressed="false">Strych</button>
+                <button type="button" class="choice-chip" data-value="Garaż" aria-pressed="false">Garaż</button>
+                <button type="button" class="choice-chip" data-value="Pojedyncze meble / AGD" aria-pressed="false">Pojedyncze meble / AGD</button>
+              </div>
+            </div>
+
+            <div class="step-group">
+              <div class="step-label">
+                <span class="step-num">2</span>
+                <span>Skala zlecenia</span>
+              </div>
+              <div class="chip-grid" data-group="scale" role="group" aria-label="Skala zlecenia">
+                <button type="button" class="choice-chip" data-value="Kilka rzeczy" aria-pressed="false">Kilka rzeczy</button>
+                <button type="button" class="choice-chip" data-value="Częściowe" aria-pressed="false">Częściowe</button>
+                <button type="button" class="choice-chip" data-value="Całe pomieszczenie" aria-pressed="true">Całe pomieszczenie</button>
+                <button type="button" class="choice-chip" data-value="Całe mieszkanie" aria-pressed="false">Całe mieszkanie</button>
+              </div>
+            </div>
+
+            <div class="step-group">
+              <div class="step-label">
+                <span class="step-num">3</span>
+                <span>Piętro i dostęp</span>
+              </div>
+              <div class="chip-grid" data-group="access" role="group" aria-label="Piętro i dostęp">
+                <button type="button" class="choice-chip" data-value="Parter / garaż" aria-pressed="false">Parter / garaż</button>
+                <button type="button" class="choice-chip" data-value="Piętro z windą" aria-pressed="true">Piętro z windą</button>
+                <button type="button" class="choice-chip" data-value="Piętro bez windy" aria-pressed="false">Piętro bez windy</button>
+                <button type="button" class="choice-chip" data-value="Piwnica / strych" aria-pressed="false">Piwnica / strych</button>
+              </div>
+            </div>
+
+            <div class="step-group" style="padding-bottom: 0; margin-bottom: 0; border-bottom: none;">
+              <div class="step-label">
+                <span class="step-num">4</span>
+                <span>Lokalizacja</span>
+              </div>
+              <div class="chip-grid" data-group="city" role="group" aria-label="Lokalizacja">
+                <button type="button" class="choice-chip" data-value="Gdynia" aria-pressed="true">Gdynia</button>
+                <button type="button" class="choice-chip" data-value="Sopot" aria-pressed="false">Sopot</button>
+                <button type="button" class="choice-chip" data-value="Gdańsk" aria-pressed="false">Gdańsk</button>
+                <button type="button" class="choice-chip" data-value="Rumia / Reda / okolice" aria-pressed="false">Rumia / Reda / okolice</button>
+              </div>
+            </div>
+
+            <div class="photo-check-wrap">
+              <label class="check-pill">
+                <input type="checkbox" id="photosCheck" checked>
+                <span>Dołączę 2–3 zdjęcia w WhatsApp do dokładniejszej wyceny</span>
+              </label>
+            </div>
+
+            <div class="note-field-wrap">
+              <label for="extraNoteInput" class="note-label">Preferowany termin lub krótka uwaga (opcjonalnie)</label>
+              <input
+                type="text"
+                id="extraNoteInput"
+                class="note-input"
+                maxlength="140"
+                placeholder="np. przyszły tydzień, dodatkowo stara pralka i wersalka"
+                autocomplete="off"
+              >
+            </div>
+          </div>
+
+          <div class="preview-panel">
+            <div class="preview-head">
+              <span class="preview-title">Podgląd wiadomości</span>
+              <span class="preview-badge">Gotowe do wysłania</span>
+            </div>
+
+            <div class="preview-box" id="messagePreview" aria-live="polite"></div>
+
+            <div class="photo-tip">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+                <circle cx="12" cy="13" r="4"></circle>
+              </svg>
+              <span>Po otwarciu WhatsApp możesz od razu dodać 2–3 zdjęcia pokoju lub piwnicy — przyspieszy to wycenę.</span>
+            </div>
+
+            <div class="preview-actions">
+              <a
+                href="https://wa.me/48518830288"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-wa"
+                id="waSendLink"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                </svg>
+                <span>Wyślij zapytanie na WhatsApp</span>
+              </a>
+
+              <div class="preview-secondary-row">
+                <button type="button" class="btn btn-outline btn-small" id="copyMsgBtn">
+                  <span id="copyBtnLabel">Skopiuj treść</span>
+                </button>
+                <a href="sms:+48518830288" class="btn btn-outline btn-small" id="smsSendLink">
+                  <span>Wyślij SMS</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="jak-dzialamy">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Jak to działa w 3 krokach</h2>
+          <p class="section-desc">
+            Od pierwszego zdjęcia na WhatsApp do pustego, czystego lokalu bez zbędnych telefonów.
+          </p>
+        </div>
+
+        <div class="process-grid">
+          <div class="process-card">
+            <span class="process-num">01 · ZDJĘCIA I OPIS</span>
+            <h3>Wysyłasz opis lub 2–3 zdjęcia</h3>
+            <p>Uzupełniasz krótki formularz wyżej i wysyłasz wiadomość na WhatsApp albo dzwonisz bezpośrednio pod 518 830 288.</p>
+          </div>
+          <div class="process-card">
+            <span class="process-num">02 · WYCENA I TERMIN</span>
+            <h3>Dostajesz konkretną wycenę</h3>
+            <p>Podajemy jasną kwotę bez ukrytych dopłat oraz szybki termin przyjazdu dopasowany do Twoich planów.</p>
+          </div>
+          <div class="process-card">
+            <span class="process-num">03 · REALIZACJA</span>
+            <h3>Wynosimy wszystko i sprzątamy</h3>
+            <p>Przyjeżdżamy na czas, sprawnie wynosimy meble i rzeczy, a po zakończeniu pracy zostawiamy porządek.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="opinie">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Opinie klientów z Google Maps (4,9 ★)</h2>
+          <p class="section-desc">
+            47 zweryfikowanych recenzji z Gdyni i Trójmiasta — klienci chwalą tempo, rozsądną cenę i konkretne podejście.
+          </p>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div>
+              <div class="review-stars" aria-label="5 gwiazdek">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              </div>
+              <p class="review-text">
+                „Super ekipa i świetnie wykonane zlecenie. Szybko, sprawnie i w konkurencyjnej cenie.”
+              </p>
+            </div>
+            <div class="review-footer">
+              <span class="review-author">Karolina Rychlewska</span>
+              <span class="review-date">3 miesiące temu</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="review-stars" aria-label="5 gwiazdek">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              </div>
+              <p class="review-text">
+                „Super firma, sympatyczni ludzie, mieszkanie opróżnione i wysprzątane na błysk za rozsądną cenę w dwa dni. Polecam na 100%”
+              </p>
+            </div>
+            <div class="review-footer">
+              <span class="review-author">rafał potoczny</span>
+              <span class="review-date">5 miesięcy temu</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="review-stars" aria-label="5 gwiazdek">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              </div>
+              <p class="review-text">
+                „Super ekipa. Mieszkanie i piwnica opróżnione. Cena bardzo atrakcyjna. Dla mnie bardzo duży kłopot z głowy.”
+              </p>
+            </div>
+            <div class="review-footer">
+              <span class="review-author">Lech Rychlinski</span>
+              <span class="review-date">8 miesięcy temu</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Częste pytania przed zleceniem</h2>
+          <p class="section-desc">
+            Krótkie odpowiedzi przed wysłaniem zdjęć lub telefonem.
+          </p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item is-open">
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span>Jak szybko mogę dostać wycenę na podstawie zdjęć?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel-inner">
+                <p class="faq-answer">
+                  Po otrzymaniu krótkiego opisu i 2–3 zdjęć na WhatsApp zwykle odpowiadamy tego samego dnia z konkretną wyceną i dostępnym terminem. W pilnej sprawie najszybciej zadzwonić pod 518 830 288.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Czy trzeba samemu pakować rzeczy i wynosić worki przed przyjazdem?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel-inner">
+                <p class="faq-answer">
+                  Nie ma takiej potrzeby — wszystko pakujemy, wynosimy i ładujemy sami. Wystarczy wskazać rzeczy do usunięcia, a po zakończeniu prac zostawiamy lokal uporządkowany.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Czy wywozicie ciężkie meble, stare AGD i duże gabaryty?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel-inner">
+                <p class="faq-answer">
+                  Tak — wynosimy i wywozimy szafy, wersalki, łóżka, sprzęt AGD i pozostałe gabaryty, zarówno jako pojedyncze sztuki, jak i przy pełnym opróżnianiu mieszkania, piwnicy czy garażu.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>W jakich miastach i dzielnicach realizujecie zlecenia?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel-inner">
+                <p class="faq-answer">
+                  Działamy na terenie Gdyni, Sopotu, Gdańska oraz okolicznych miejscowości (m.in. Rumia i Reda). Podaj lokalizację w kalkulatorze wyżej, żeby od razu potwierdzić dojazd.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-brand">
+        <svg width="28" height="28" viewBox="0 0 64 64" aria-hidden="true">
+          <circle cx="32" cy="32" r="30" fill="#F5C518" stroke="#121417" stroke-width="2.5"></circle>
+          <text x="32" y="38" text-anchor="middle" fill="#121417" font-family="Space Grotesk, sans-serif" font-size="22" font-weight="700">EO</text>
+        </svg>
+        <span>EKIPA OLSENA · Gdynia i Trójmiasto</span>
+      </div>
+      <div class="footer-meta">
+        <a href="tel:+48518830288">+48 518 830 288</a>
+        <span>Otwarcie od 08:00</span>
+        <span>Opróżnianie mieszkań, piwnic, strychów i garaży</span>
+      </div>
+      <div class="footer-note">
+        Wstępny projekt podglądowy dla EKIPA OLSENA
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-sticky-bar" aria-label="Szybki kontakt mobilny">
+    <a href="tel:+48518830288" class="btn btn-brand">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+      </svg>
+      <span>Zadzwoń</span>
+    </a>
+    <a
+      href="https://wa.me/48518830288"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="btn btn-wa"
+      id="mobileWaBtn"
+    >
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+      </svg>
+      <span>Wycena WhatsApp</span>
+    </a>
+  </div>
+
+  <script>
+    (function () {
+      const PHONE_WA = '48518830288';
+      const PHONE_SMS = '+48518830288';
+
+      const state = {
+        place: 'Mieszkanie',
+        scale: 'Całe pomieszczenie',
+        access: 'Piętro z windą',
+        city: 'Gdynia',
+        photos: true,
+        note: ''
+      };
+
+      const previewEl = document.getElementById('messagePreview');
+      const waLinkEl = document.getElementById('waSendLink');
+      const smsLinkEl = document.getElementById('smsSendLink');
+      const mobileWaEl = document.getElementById('mobileWaBtn');
+      const photosCheckEl = document.getElementById('photosCheck');
+      const extraNoteEl = document.getElementById('extraNoteInput');
+      const copyBtnEl = document.getElementById('copyMsgBtn');
+      const copyLabelEl = document.getElementById('copyBtnLabel');
+      const builderPanelEl = document.getElementById('builderPanel');
+
+      function buildMessage() {
+        const lines = [
+          'Dzień dobry, proszę o wycenę zlecenia w EKIPA OLSENA:',
+          '- Obiekt: ' + state.place,
+          '- Skala: ' + state.scale,
+          '- Dostęp: ' + state.access,
+          '- Lokalizacja: ' + state.city
+        ];
+        if (state.photos) {
+          lines.push('- Zdjęcia: dołączę 2–3 zdjęcia w WhatsApp');
+        }
+        const cleanNote = state.note.trim();
+        if (cleanNote) {
+          lines.push('- Termin / uwaga: ' + cleanNote);
+        }
+        lines.push('Z góry dziękuję za wycenę i najbliższy termin.');
+        return lines.join('\n');
+      }
+
+      function updateOutputs() {
+        const msg = buildMessage();
+        const encoded = encodeURIComponent(msg);
+        previewEl.textContent = msg;
+        const waHref = 'https://wa.me/' + PHONE_WA + '?text=' + encoded;
+        const smsHref = 'sms:' + PHONE_SMS + '?body=' + encoded;
+        waLinkEl.href = waHref;
+        mobileWaEl.href = waHref;
+        smsLinkEl.href = smsHref;
+      }
+
+      document.querySelectorAll('.chip-grid').forEach(function (groupEl) {
+        const key = groupEl.getAttribute('data-group');
+        groupEl.addEventListener('click', function (e) {
+          const btn = e.target.closest('.choice-chip');
+          if (!btn) return;
+          groupEl.querySelectorAll('.choice-chip').forEach(function (c) {
+            c.setAttribute('aria-pressed', 'false');
+          });
+          btn.setAttribute('aria-pressed', 'true');
+          state[key] = btn.getAttribute('data-value');
+          updateOutputs();
+        });
+      });
+
+      photosCheckEl.addEventListener('change', function () {
+        state.photos = photosCheckEl.checked;
+        updateOutputs();
+      });
+
+      extraNoteEl.addEventListener('input', function () {
+        state.note = extraNoteEl.value;
+        updateOutputs();
+      });
+
+      function smoothScrollTo(targetId) {
+        const target = document.getElementById(targetId);
+        if (!target) return;
+        const header = document.querySelector('.site-header');
+        const offset = (header ? header.offsetHeight : 64) + 16;
+        const startY = window.pageYOffset;
+        const targetY = Math.max(0, target.getBoundingClientRect().top + startY - offset);
+        const distance = targetY - startY;
+        const duration = 550;
+        const startTime = performance.now();
+
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          window.scrollTo(0, targetY);
+          return;
+        }
+
+        function easeInOutCubic(t) {
+          return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+        }
+
+        function step(now) {
+          const elapsed = now - startTime;
+          const p = Math.min(elapsed / duration, 1);
+          window.scrollTo(0, startY + distance * easeInOutCubic(p));
+          if (p < 1) requestAnimationFrame(step);
+        }
+        requestAnimationFrame(step);
+      }
+
+      document.querySelectorAll('[data-scroll-target]').forEach(function (trigger) {
+        trigger.addEventListener('click', function (e) {
+          e.preventDefault();
+          smoothScrollTo(trigger.getAttribute('data-scroll-target'));
+        });
+      });
+
+      let highlightTimer = null;
+      document.querySelectorAll('[data-select-place]').forEach(function (card) {
+        card.addEventListener('click', function () {
+          const val = card.getAttribute('data-select-place');
+          const group = document.querySelector('.chip-grid[data-group="place"]');
+          if (group) {
+            group.querySelectorAll('.choice-chip').forEach(function (chip) {
+              chip.setAttribute('aria-pressed', chip.getAttribute('data-value') === val ? 'true' : 'false');
+            });
+          }
+          state.place = val;
+          updateOutputs();
+          smoothScrollTo('wycena');
+
+          builderPanelEl.classList.add('is-highlighted');
+          clearTimeout(highlightTimer);
+          highlightTimer = setTimeout(function () {
+            builderPanelEl.classList.remove('is-highlighted');
+          }, 1400);
+        });
+      });
+
+      let copyResetTimer = null;
+      copyBtnEl.addEventListener('click', function () {
+        const text = buildMessage();
+        function showCopied() {
+          copyLabelEl.textContent = 'Skopiowano!';
+          copyBtnEl.classList.add('btn-copied');
+          clearTimeout(copyResetTimer);
+          copyResetTimer = setTimeout(function () {
+            copyLabelEl.textContent = 'Skopiuj treść';
+            copyBtnEl.classList.remove('btn-copied');
+          }, 2200);
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(showCopied).catch(function () {
+            fallbackCopy(text);
+            showCopied();
+          });
+        } else {
+          fallbackCopy(text);
+          showCopied();
+        }
+      });
+
+      function fallbackCopy(text) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); } catch (e) {}
+        document.body.removeChild(ta);
+      }
+
+      document.querySelectorAll('.faq-trigger').forEach(function (trigger) {
+        trigger.addEventListener('click', function () {
+          const item = trigger.closest('.faq-item');
+          const wasOpen = item.classList.contains('is-open');
+          document.querySelectorAll('.faq-item').forEach(function (other) {
+            other.classList.remove('is-open');
+            const btn = other.querySelector('.faq-trigger');
+            if (btn) btn.setAttribute('aria-expanded', 'false');
+          });
+          if (!wasOpen) {
+            item.classList.add('is-open');
+            trigger.setAttribute('aria-expanded', 'true');
+          }
+        });
+      });
+
+      updateOutputs();
+    })();
+  </script>
+</body>
+</html>
